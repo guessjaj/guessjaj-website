@@ -57,6 +57,9 @@ export function SiteFooter() {
           © {year} {studio.studioName}
           <span aria-hidden="true"> · </span>
           <span className="visually-hidden">. </span>
+          Built by Mahi Mokhtari
+          <span aria-hidden="true"> · </span>
+          <span className="visually-hidden">. </span>
           Photographs via Unsplash, not a portrait.
         </p>
       </div>
